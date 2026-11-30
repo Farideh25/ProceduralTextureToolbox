@@ -1,5 +1,5 @@
 * **Name:** Farida Dabit
-* **Student ID:** REMOVED
+* **Student ID:**
 **Course:** Computer Graphics
 
 # Procedural Texture Toolbox
